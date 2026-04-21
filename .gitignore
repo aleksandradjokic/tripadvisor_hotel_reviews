@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Python cache and artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+.venv/
+venv_tf/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment and local settings
+.env
+*.env
